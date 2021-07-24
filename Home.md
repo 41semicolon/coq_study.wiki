@@ -1,3 +1,3 @@
 - [logical annotation like `{n|even n}`](sig)
-- [sumbool like `{3<n}+{n≤3}`](sumbool)
+- [sumbool and decidability like `{3<n}+{n≤3}`](sum_dec)
 

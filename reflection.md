@@ -19,24 +19,23 @@ Check eqb_spec: forall b1 b2:bool, reflect (b1=b2) (b1=?b2).
 ```coq
 Require Import Even.
 
-
 Fixpoint evenb (n:nat): bool :=
   match n with O => true | S n' => negb (evenb n') end.
 
-Theorem evenb_spec: forall n, reflect (even n) (evenb n).
+Definition evenb_spec: forall n, reflect (even n) (evenb n).
 Proof. induction n.
  - repeat constructor.
  - simpl. destruct IHn as [e|e];simpl; constructor.
   + intro. apply odd_S in e. eapply not_even_and_odd; eassumption.
   + constructor. destruct (even_odd_dec n);intuition.
-Qed.
+Defined.
 
 Example evenb_evenb_plus: forall n m,
    evenb m = true -> evenb n = true -> evenb (m+n) = true.
 Proof. intros.
-  destruct (evenb_spec m);try discriminate.
-  destruct (evenb_spec n);try discriminate.
-  destruct (evenb_spec (m+n));try reflexivity.
+  destruct (evenb_spec m);[|discriminate].
+  destruct (evenb_spec n);[|discriminate].
+  destruct (evenb_spec (m+n));[reflexivity|].
   destruct n0. apply even_even_plus;trivial. 
 Qed.
 ```

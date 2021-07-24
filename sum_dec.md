@@ -25,4 +25,28 @@ decidablityの証明は一般に煩雑だ。`Nat.eq_dec` を Print してみた�
 ```coq
 Definition my_eqdec (n m:nat): {n=m}+{n<>m}.
 Proof. decide equality. Defined.
+
+Definition my_eqdec': forall (n m:nat), {n=m}+{n<>m}.
+Proof. induction n.
+ - destruct m. left. reflexivity. right. discriminate.
+ - intros [|m'].
+ + right. discriminate.
+ + destruct (IHn m').
+ * left. subst. trivial.
+ * right. injection. auto.
+Defined. 
+```
+
+なお、直和型とorは住む世界が違う:
+
+```coq
+Check 1=1 \/ 1<>1     : Prop.
+Check or (1=1) (1<>1): Prop.
+Check sumbool (1=1) (1<>1): Type.
+Check {1=1}+{1<>1}          : Type.
+Lemma p1r: 1=1. Proof. trivial. Qed.
+Check or_introl p1r  : 1=1 \/ 1<>1.
+Check or_intror p1r  : 1<>1 \/ 1=1.
+Check left p1r         : {1=1}+{1<>1}.
+Check right p1r       : {1<>1}+{1=1}.
 ```

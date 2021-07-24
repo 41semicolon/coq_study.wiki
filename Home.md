@@ -1,2 +1,2 @@
-- [logical annotations like {n|even n}](sig)
+- [logical annotations like `{n|even n}`](sig)
 

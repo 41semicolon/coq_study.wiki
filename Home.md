@@ -5,15 +5,16 @@
 ---
 
 Links
-- Textbook
+- Textbooks and educational Stuff
     - [SoftwareFoundations](https://softwarefoundations.cis.upenn.edu/)
+    - [Modelling and verifying algorithms in Coq: an introduction](https://fzn.fr/teaching/coq/ecole11/)
+- Articles and papers
+    - [Christine Paulin-Mohring『Introduction to the Calculus of Inductive Constructions』](https://hal.inria.fr/hal-01094195/document)
+    - [Pierre Castéran, Matthieu Sozeau 『A Gentle Introduction to Type Classes and Relations in Coq』](https://www.labri.fr/perso/casteran/CoqArt/TypeClassesTut/typeclassestut.pdf)
+    - [髙橋真『Coqによる定理証明入門』](http://herb.h.kobe-u.ac.jp/coq/coq.pdf)
+    - [Yves Bertot『Coq in a Hurry』](https://cel.archives-ouvertes.fr/file/index/docid/459139/filename/coq-hurry.pdf)
 - Official Documentation
     - [標準ライブラリ](https://coq.inria.fr/distrib/current/stdlib/)
     - [タクティック一覧](https://coq.inria.fr/refman/proof-engine/tactics.html)
     - [理論的背景=CIC](https://coq.inria.fr/refman/language/cic.html) 
     - [Coqレポジトリのtheories](https://github.com/coq/coq/tree/master/theories): 証明のお手本として
-- Articles
-    - [Christine Paulin-Mohring『Introduction to the Calculus of Inductive Constructions』](https://hal.inria.fr/hal-01094195/document)
-    - [Pierre Castéran, Matthieu Sozeau 『A Gentle Introduction to Type Classes and Relations in Coq』](https://www.labri.fr/perso/casteran/CoqArt/TypeClassesTut/typeclassestut.pdf)
-    - [髙橋真『Coqによる定理証明入門』](http://herb.h.kobe-u.ac.jp/coq/coq.pdf)
-    - [Yves Bertot『Coq in a Hurry』](https://cel.archives-ouvertes.fr/file/index/docid/459139/filename/coq-hurry.pdf)

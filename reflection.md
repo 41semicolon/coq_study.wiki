@@ -39,3 +39,5 @@ Proof. intros.
   destruct n0. apply even_even_plus;trivial. 
 Qed.
 ```
+
+なお、`P`と`~P`という組み合わせでなくても、つまり `P`, `Q` という組み合わせでもよい。その場合は`reflect`ではなく`BoolSpec`という型になる

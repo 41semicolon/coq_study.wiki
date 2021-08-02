@@ -1,6 +1,13 @@
 # 直和型と決定性 `{A}+{B}`
 
-二つの命題`A B:Prop`のどちらか一方の根拠が存在する場合の型――直和型`{A}+{B}`つまり`sumbool A B`のノーテーション――を構成できる。`sumbool`は`left`,`right`という二つの構成子のみを持つので、`destruct`した際には二つのbranchに分かれる:
+二つの型のどちらかである場合の型――直和型――は構成子`inr`,`inl`で構成でき`nat+bool`などと表記される:
+
+```
+Check inl 1: nat+bool.
+Check inr false: nat+bool.
+```
+
+一方二つの命題`A B:Prop`のどちらか一方の根拠が存在する場合の型`sumbool A B`も構成できる。`sumbool`も直和型同様`left`,`right`という二つの構成子のみを持つので、`destruct`した際には二つのbranchに分かれる:
 
 ```coq
 Theorem e1r: 1=1. Proof. trivial. Qed.

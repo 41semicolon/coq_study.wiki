@@ -1,5 +1,5 @@
 - [Types with logical annotations, such as `{n|even n}`](sig)
-- [Sumbool and decidability, such as `{3<n}+{n≤3}`](sum_dec)
+- [Decidability using sumbool, such as `{3<n}+{n≤3}`](sum_dec)
 - [Reflection that bridges between Prop and Bool](reflection)
 - [Equivalences and Morphisms enhance some tactics](equiv) 
 ---

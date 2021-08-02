@@ -2,7 +2,7 @@
 
 二つの型のどちらかである場合の型――直和型――は構成子`inr`,`inl`で構成でき`nat+bool`などと表記される:
 
-```
+```coq
 Check inl 1: nat+bool.
 Check inr false: nat+bool.
 ```

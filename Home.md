@@ -18,3 +18,8 @@ Links
     - [タクティック一覧](https://coq.inria.fr/refman/proof-engine/tactics.html)
     - [理論的背景=CIC](https://coq.inria.fr/refman/language/cic.html) 
     - [Coqレポジトリのtheories](https://github.com/coq/coq/tree/master/theories): 証明のお手本として
+
+---
+Notes on SF.
+
+- [LF](sf_lf)

@@ -1,2 +1,2 @@
-- Basics.v
-  - nothing special.
+- Basics.v: 特になし
+- Induction.v: 特になし

@@ -4,3 +4,6 @@
 - Poly.v
   - 型を明示するかわりに穴`_`でCoqに型推論させるのを Type Argument Synthesis と呼ぶ。
   - チャーチ数の符号化に多相型が関わってくるのが面白かった。`A->A`なる`n`回やる関数をm回やる
+- Tactics.v
+  - Inductiveな定義はinjectiveness, disunionessを含意するので`injection`や`discriminate`が有用な手立てとなる
+  - `f_equal`タクティックは忘れがちなので覚えておく

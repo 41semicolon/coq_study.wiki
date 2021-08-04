@@ -1,3 +1,6 @@
 - Basics.v: 特になし
 - Induction.v: 特になし
 - Lists.v: 特になし
+- Poly.v
+  - 型を明示するかわりに穴`_`でCoqに型推論させるのを Type Argument Synthesis と呼ぶ。
+  - チャーチ数の符号化に多相型が関わってくるのが面白かった。`A->A`なる`n`回やる関数をm回やる

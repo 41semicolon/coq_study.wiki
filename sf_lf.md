@@ -3,7 +3,9 @@
 - Lists.v: 特になし
 - Poly.v
   - 型を明示するかわりに穴`_`でCoqに型推論させるのを Type Argument Synthesis と呼ぶ。
-  - チャーチ数の符号化に多相型が関わってくるのが面白かった。`A->A`なる`n`回やる関数をm回やる
+  - チャーチ数の符号化に多相型が関わってくるのが面白かった。`exp n m`は型`A->A`なる`n`回やる関数をm回やる
 - Tactics.v
   - Inductiveな定義はinjectiveness, disunionessを含意するので`injection`や`discriminate`が有用な手立てとなる
   - `f_equal`タクティックは忘れがちなので覚えておく
+- Logic.v
+  - 排中律の二重否定~~EMが証明できる事実は、Coqが整合的なら~EMが証明できないことを含意するので、Coq+EMが整合的であることを意味する

@@ -3,7 +3,7 @@
 - Lists.v: 特になし
 - Poly.v
   - 型を明示するかわりに穴`_`でCoqに型推論させるのを Type Argument Synthesis と呼ぶ。
-  - チャーチ数の符号化に多相型が関わってくるのが面白かった。`exp n m`は型`A->A`なる`n`回やる関数をm回やる
+  - チャーチ数の符号化に多相型が関わってくるのが面白かった。`exp n m`は型`A->A`なる`n`回やる関数を`m`回やる
 - Tactics.v
   - Inductiveな定義はinjectiveness, disunionessを含意するので`injection`や`discriminate`が有用な手立てとなる
   - `f_equal`タクティックは忘れがちなので覚えておく
@@ -16,4 +16,7 @@
 - Imp.v
   - InductiveなPropertyの構成子の宣言には面倒でも`:`の左側に色々持ってきた方がCoqが自動生成する名前をある程度制御できるので好ましい
   - `Coercion` や custom grammar など結構便利だけどややこしいのが多いので機会があるごとに見直したい
-  - ひととおり見たけど、whileまわりの評価関係がややこしいという印象。それ以外は楽勝。
+  - ひととおり見たけど、whileまわりの評価関係がややこしい「初期状態stにおいてループ条件を満たし、ループを１回回した後の状態st'で再度回してst''で停止するなら、stはst''で停止する」。それ以外は楽勝。
+- Auto.v
+  - Hintデータベースに登録する `Hint Resolve`, `Hint Constructors`, `Hint Unfold` あたりは使いそうなので覚えておく。
+  - `congruence` タクティック便利じゃん。`discriminate`できそうなときにも使えるのがうれしい

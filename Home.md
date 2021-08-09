@@ -8,6 +8,7 @@ Links
 - Textbooks and educational Stuff
     - [SoftwareFoundations](https://softwarefoundations.cis.upenn.edu/)
     - [Modelling and verifying algorithms in Coq: an introduction](https://fzn.fr/teaching/coq/ecole11/)
+    - [DeepSpec Summer School 2017](https://deepspec.org/event/dsss17/schedule.html)
 - Articles and papers
     - [Christine Paulin-Mohring『Introduction to the Calculus of Inductive Constructions』](https://hal.inria.fr/hal-01094195/document)
     - [Pierre Castéran, Matthieu Sozeau 『A Gentle Introduction to Type Classes and Relations in Coq』](https://www.labri.fr/perso/casteran/CoqArt/TypeClassesTut/typeclassestut.pdf)

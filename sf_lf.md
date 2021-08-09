@@ -21,7 +21,7 @@
   - Hintデータベースに登録する `Hint Resolve`, `Hint Constructors`, `Hint Unfold` あたりは使いそうなので覚えておく。
   - `congruence` タクティック便利じゃん。`discriminate`できそうなときにも使えるのがうれしい
 
---
+---
 Options
 
 - Rel.v: 特になし

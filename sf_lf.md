@@ -28,4 +28,5 @@ Options
 - ProofObject.v
    - Falseの証明項を直接書き下すときには `match x with end` というように何ともマッチさせないという形で作れる（Falseの帰納的定義からも明らか）
    - Coqの帰納的定義によるequality はLeniviz equality と同値であると証明できる
-
+- IndPrinciples.v
+   - Inductiveに定義するときには可能な限りインデックスに引数を持ってくる方が使いやすい帰納原理が生成される

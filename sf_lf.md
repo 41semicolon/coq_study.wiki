@@ -25,5 +25,7 @@
 Options
 
 - Rel.v: 特になし
-
+- ProofObject.v
+   - Falseの証明項を直接書き下すときには `match x with end` というように何ともマッチさせないという形で作れる（Falseの帰納的定義からも明らか）
+   - Coqの帰納的定義によるequality はLeniviz equality と同値であると証明できる
 

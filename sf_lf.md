@@ -1,3 +1,7 @@
+バージョン: Version 6.0 (2021-05-26 09:57, Coq 8.12 or later)
+
+---
+
 - Basics.v: 特になし
 - Induction.v: 特になし
 - Lists.v: 特になし
